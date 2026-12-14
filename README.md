@@ -172,7 +172,7 @@ Pytest: **268 passed**. Coverage: **83%** across `config`, `schemas`, `reliabili
 - The current direct coordinator path exercises typed specialist tools. A complete ADK-managed runtime/session lifecycle is not included.
 - Pub/Sub infrastructure setup, live cloud delivery, and live Gemini quality were not evaluated offline.
 - A one-question live Gemini smoke attempt reached the API but received repeated 503/504 responses; no full live evaluation was run.
-- No GitHub remote or connected GitHub integration is configured for this workspace, so the project has not been pushed.
+- Streamlit Community Cloud deployment is pending account authorization and secret configuration.
 - Baseline evidence is corpus-order selected to keep the supplied document budget comparable, not to provide an independently tuned baseline retrieval system.
 
 ## Next steps
@@ -184,9 +184,9 @@ Pytest: **268 passed**. Coverage: **83%** across `config`, `schemas`, `reliabili
 
 ## Deploy
 
-1. Push this repository to GitHub. The local `.env` file is ignored and must not be committed.
+1. This project is in the public GitHub repository [Manojchary/multi-agent-research-workflow](https://github.com/Manojchary/multi-agent-research-workflow). The local `.env` file is ignored and must not be committed.
 2. In Streamlit Community Cloud, create a new app and select this repository, the `main` branch, and `app_ui.py` as the main file.
-3. In the app's secrets settings, add `GEMINI_API_KEY = "your-key"`. Do not add the key to source files or a committed secrets file.
+3. In the app's secrets settings, add `GEMINI_API_KEY = "your-rotated-key"`. Do not add the key to source files or a committed secrets file.
 4. Select Python 3.11 in the advanced settings, save, and deploy.
 
 Deployed app: [Open the Streamlit app](PASTE_STREAMLIT_APP_URL_HERE)
