@@ -189,4 +189,4 @@ Pytest: **268 passed**. Coverage: **83%** across `config`, `schemas`, `reliabili
 3. In the app's secrets settings, add `GEMINI_API_KEY = "your-rotated-key"`. Do not add the key to source files or a committed secrets file.
 4. Select Python 3.11 in the advanced settings, save, and deploy.
 
-Deployed app: [Open the Streamlit app](PASTE_STREAMLIT_APP_URL_HERE)
+Deployed app: [Open the Streamlit app](https://multi-agent-research-workflow-mmehpr92hhnvpa6wscvfmt.streamlit.app/)
