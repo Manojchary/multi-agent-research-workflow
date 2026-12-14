@@ -1,0 +1,6 @@
+[browser]
+gatherUsageStats = false
+
+# The page title is set by st.set_page_config in app_ui.py.
+[theme]
+base = "light"

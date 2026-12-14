@@ -68,7 +68,7 @@ python -m pip install -r requirements.txt
 Copy-Item .env.example .env
 ```
 
-Set `GOOGLE_API_KEY` in `.env` to enable live Gemini calls. The offline commands do not require credentials.
+Set `GEMINI_API_KEY` in `.env` for the Streamlit app; the app maps it to the existing config module's `GOOGLE_API_KEY` setting at runtime. Direct evaluation commands use `GOOGLE_API_KEY`. The offline commands do not require credentials.
 
 One offline demonstration run:
 
@@ -81,6 +81,7 @@ python scripts/demo.py
 | Variable | Default | Meaning |
 |---|---|---|
 | `MODEL_NAME` | `gemini-3.8-flash` | Gemini model name |
+| `GEMINI_API_KEY` | empty | Streamlit app key; set locally or in Streamlit Cloud secrets |
 | `GOOGLE_API_KEY` | empty | Gemini API credential |
 | `API_TIMEOUT_SECONDS` | `10` | Deadline for each external call |
 | `STEP_LIMIT` | `6` | Maximum specialist-loop steps per question |
@@ -95,6 +96,7 @@ python scripts/demo.py
 
 ```dotenv
 MODEL_NAME=gemini-3.8-flash
+GEMINI_API_KEY=
 GOOGLE_API_KEY=
 API_TIMEOUT_SECONDS=10
 STEP_LIMIT=6
@@ -179,3 +181,12 @@ Pytest: **268 passed**. Coverage: **83%** across `config`, `schemas`, `reliabili
 - Replace lexical verification with calibrated evidence entailment and adversarial tests.
 - Provision Pub/Sub resources and add a cloud integration test with a disposable project.
 - Add confidence intervals and paired significance tests for the agent versus baseline comparison.
+
+## Deploy
+
+1. Push this repository to GitHub. The local `.env` file is ignored and must not be committed.
+2. In Streamlit Community Cloud, create a new app and select this repository, the `main` branch, and `app_ui.py` as the main file.
+3. In the app's secrets settings, add `GEMINI_API_KEY = "your-key"`. Do not add the key to source files or a committed secrets file.
+4. Select Python 3.11 in the advanced settings, save, and deploy.
+
+Deployed app: [Open the Streamlit app](PASTE_STREAMLIT_APP_URL_HERE)
