@@ -1,0 +1,40 @@
+{"id": "HR-01", "title": "Annual leave", "text": "Employees receive 20 days of paid annual leave per calendar year. Leave requests require manager approval at least five business days in advance."}
+{"id": "HR-02", "title": "Sick leave", "text": "Employees receive 10 paid sick days per year. A medical certificate is required after three consecutive sick days."}
+{"id": "HR-03", "title": "Parental leave", "text": "Primary caregivers receive 16 weeks of paid parental leave. Secondary caregivers receive 6 weeks, usable within six months of birth or adoption."}
+{"id": "HR-04", "title": "Remote work", "text": "Employees may work remotely up to three days per week with manager approval. New hires must work onsite for their first 30 days."}
+{"id": "HR-05", "title": "Working hours", "text": "Core collaboration hours are 10:00 to 15:00 local time. Full-time employees work 40 hours per week."}
+{"id": "HR-06", "title": "Learning budget", "text": "Each employee has an annual learning budget of $1,200. Courses above $500 require director approval."}
+{"id": "HR-07", "title": "Wellness benefit", "text": "The company reimburses up to $40 per month for eligible wellness expenses. Claims must be submitted within 60 days."}
+{"id": "HR-08", "title": "Performance reviews", "text": "Formal performance reviews occur twice each year, in April and October. Employees submit a self-review one week before the meeting."}
+{"id": "HR-09", "title": "Promotion eligibility", "text": "Employees must have at least 12 months in their current role to be considered for promotion. A promotion requires manager and department head approval."}
+{"id": "HR-10", "title": "Work travel", "text": "Air travel must be economy class for flights under six hours. Flights of six hours or longer may be booked in premium economy with VP approval."}
+{"id": "HR-11", "title": "Hotel limits", "text": "The lodging limit is $220 per night in standard cost cities and $300 per night in high-cost cities. Taxes are excluded from these limits."}
+{"id": "HR-12", "title": "Meal allowance", "text": "The daily meal allowance is $65 in the United States and $85 internationally. Alcohol is not reimbursable."}
+{"id": "HR-13", "title": "Ground transport", "text": "Employees should use public transit when practical. Rideshare is reimbursable for late-night travel after 22:00 or when carrying equipment."}
+{"id": "HR-14", "title": "Expense deadlines", "text": "Travel expenses must be submitted within 30 calendar days after the trip ends. Late submissions require finance director approval."}
+{"id": "HR-15", "title": "Receipt rules", "text": "Receipts are required for individual expenses of $25 or more. Missing receipts require a signed explanation."}
+{"id": "HR-16", "title": "Corporate card", "text": "Corporate cards are issued to employees who travel at least four times per year. Personal charges are prohibited and must be repaid within five business days."}
+{"id": "HR-17", "title": "Approval matrix", "text": "Managers approve expenses up to $1,000. Department heads approve amounts from $1,001 through $5,000. The CFO approves expenses above $5,000."}
+{"id": "HR-18", "title": "Equipment", "text": "New employees may request one laptop and one monitor. Replacement laptops are available after 36 months or when IT confirms a fault."}
+{"id": "HR-19", "title": "Home office", "text": "A one-time home office allowance of $500 is available to remote-eligible employees. Purchases require manager approval before ordering."}
+{"id": "HR-20", "title": "Internet reimbursement", "text": "Remote employees may claim up to $50 per month for home internet. The benefit is not available during unpaid leave."}
+{"id": "HR-21", "title": "Commuter benefit", "text": "Employees can claim up to $120 monthly for public transit. Parking is excluded except at company-approved sites."}
+{"id": "HR-22", "title": "Relocation", "text": "Relocation assistance is capped at $8,000 for director-approved moves over 100 miles. Reimbursement requires itemized receipts."}
+{"id": "HR-23", "title": "Conference travel", "text": "Conference registration up to $1,500 per event is covered with manager approval. Employees must share a short learning summary afterward."}
+{"id": "HR-24", "title": "Recruiting referral", "text": "A $2,000 referral bonus is paid after the referred employee completes 90 days. The referrer must be employed on the payment date."}
+{"id": "HR-25", "title": "Internship", "text": "Interns receive $28 per hour and may work up to 40 hours per week. Internships last 12 weeks unless the VP approves an extension."}
+{"id": "HR-26", "title": "Contractors", "text": "Contractors submit invoices monthly. Payment terms are net 30 days after manager approval and receipt of a valid invoice."}
+{"id": "HR-27", "title": "Security training", "text": "All employees complete security training within 14 days of joining and renew it annually by March 31."}
+{"id": "HR-28", "title": "Data handling", "text": "Confidential customer data may only be stored in approved company systems. Personal cloud storage and personal email are prohibited."}
+{"id": "HR-29", "title": "Incident reporting", "text": "Suspected security incidents must be reported to security@example.test within one hour. Employees should not investigate on their own."}
+{"id": "HR-30", "title": "Device security", "text": "Company laptops must use full-disk encryption and automatic screen lock after five minutes. Lost devices must be reported immediately."}
+{"id": "HR-31", "title": "Code of conduct", "text": "Employees disclose potential conflicts of interest to their manager and People Operations within five business days."}
+{"id": "HR-32", "title": "Gifts", "text": "Employees may accept business gifts valued at $50 or less. Gifts above $50 must be declined or reported to Compliance."}
+{"id": "HR-33", "title": "Business meals", "text": "Business meals are reimbursable up to $90 per attendee with a documented business purpose and attendee list."}
+{"id": "HR-34", "title": "Volunteer day", "text": "Employees receive one paid volunteer day per calendar year. Requests need manager approval two weeks in advance."}
+{"id": "HR-35", "title": "Public holidays", "text": "The company observes 11 paid public holidays each year. Local offices publish their calendar by December 1."}
+{"id": "HR-36", "title": "Overtime", "text": "Non-exempt employees receive 1.5 times their regular rate for hours over 40 in a workweek. Overtime needs advance manager approval."}
+{"id": "HR-37", "title": "Salary changes", "text": "Salary changes take effect on the first day of a month. Payroll needs approved changes by the 15th of the prior month."}
+{"id": "HR-38", "title": "Benefits enrollment", "text": "New employees must select health benefits within 30 days of their start date. Changes outside enrollment require a qualifying life event."}
+{"id": "HR-39", "title": "Expense exceptions", "text": "Policy exceptions must be approved in writing by the CFO before purchase. A manager cannot approve their own expense."}
+{"id": "HR-40", "title": "Company property", "text": "Employees return company property on their final working day. People Operations provides a return checklist at least five days before departure."}

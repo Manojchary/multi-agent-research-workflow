@@ -1,0 +1,9 @@
+# Runtime and test dependencies pinned for reproducible Python 3.11 installs.
+pydantic==2.14.4
+google-genai==3.9.0
+google-adk==2.16.1
+google-cloud-pubsub==2.44.0
+pytest==9.2.0
+pytest-cov==7.1.0
+python-dotenv==1.2.4
+rank-bm25==0.2.2
